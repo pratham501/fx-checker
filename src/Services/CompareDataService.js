@@ -6,7 +6,7 @@ import { useValueStore } from "@/stores/ValueStore";
 export const getCompareData = async () => {
   try {
     const res = await httpClient.get(
-      `?base=${
+      `rates?base=${
         useValueStore.getState().sendCurrency
       }&quotes=${currenciesForCompare.map((curr) => curr)},`
     );

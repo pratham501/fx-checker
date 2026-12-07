@@ -15,7 +15,7 @@ export const getLiveMarketData = async () => {
 
   try {
     const res = await httpClient.get(
-      `?from=${yesterdayDate}&quotes=INR,USD,JPY,GBP,CNY`
+      `rates?from=${yesterdayDate}&quotes=INR,USD,JPY,GBP,CNY`
     );
 
     setItemData("liveMarketData", res.data);

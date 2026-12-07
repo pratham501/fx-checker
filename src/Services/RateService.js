@@ -16,7 +16,7 @@ export async function getRate() {
 
   try {
     const res = await httpClient.get(
-      `?base=${useValueStore.getState().sendCurrency}&quotes=${
+      `rates?base=${useValueStore.getState().sendCurrency}&quotes=${
         useValueStore.getState().receiveCurrency
       }`
     );

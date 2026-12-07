@@ -7,7 +7,7 @@ export async function getFavData(send, receive) {
 
   try {
     const res = await httpClient.get(
-      `?base=${send}&from=${yesterdayDate}&quotes=${receive}`
+      `rates?base=${send}&from=${yesterdayDate}&quotes=${receive}`
     );
     return res.data;
   } catch (e) {

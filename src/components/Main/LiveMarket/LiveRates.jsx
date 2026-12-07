@@ -12,6 +12,10 @@ const LiveRates = () => {
 
   const { loadingLiveMarket, setLoadingLiveMarket } = useLoadingStore();
 
+  useEffect(() => {
+    console.log("liveMarketData-", liveMarketData);
+  }, []);
+
   return (
     <div className="flex overflow-hidden ">
       <div className="flex shrink-0 enable-marquee">

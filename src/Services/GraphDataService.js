@@ -66,11 +66,10 @@ const getOneMonthData = async () => {
 
   try {
     const res = await httpClient.get(
-      `?base=${
+      `rates?base=${
         useValueStore.getState().sendCurrency
       }&from=${oneMonthDate}&quotes=${useValueStore.getState().receiveCurrency}`
     );
-
 
     if (savedData) {
       savedData["oneMonth"] = res.data;
@@ -111,7 +110,7 @@ const getThreeMonthData = async () => {
 
   try {
     const res = await httpClient.get(
-      `?base=${
+      `rates?base=${
         useValueStore.getState().sendCurrency
       }&from=${threeMonthDate}&quotes=${
         useValueStore.getState().receiveCurrency
@@ -156,7 +155,7 @@ const getOneYearData = async () => {
 
   try {
     const res = await httpClient.get(
-      `?base=${
+      `rates?base=${
         useValueStore.getState().sendCurrency
       }&from=${oneYearDate}&quotes=${useValueStore.getState().receiveCurrency}`
     );

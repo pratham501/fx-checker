@@ -2,7 +2,7 @@ import { useHistoryStore } from "@/stores/HistoryStore";
 import moment from "moment";
 
 export const getYesterdayDate = () => {
-  const yesterdayDate = new moment().subtract(1, "days").format("YYYY-MM-D");
+  const yesterdayDate = new moment().subtract(1, "days").format("YYYY-MM-DD");
   return yesterdayDate;
 };
 
@@ -12,24 +12,26 @@ export function getTodayDateInWords() {
 }
 
 export function getTodayDate() {
-  const date = new moment().format("D-MM-YYYY");
+  const date = new moment().format("DD-MM-YYYY");
   return date;
 }
 
 export function getOneMonthDate() {
-  const oneMonthDate = new moment().subtract(1, "months").format("YYYY-MM-D");
+  const oneMonthDate = new moment().subtract(1, "months").format("YYYY-MM-DD");
 
   return oneMonthDate;
 }
 
 export function getThreeMonthDate() {
-  const threeMonthDate = new moment().subtract(3, "months").format("YYYY-MM-D");
+  const threeMonthDate = new moment()
+    .subtract(3, "months")
+    .format("YYYY-MM-DD");
 
   return threeMonthDate;
 }
 
 export function getOneYearDate() {
-  const oneYearDate = new moment().subtract(1, "years").format("YYYY-MM-D");
+  const oneYearDate = new moment().subtract(1, "years").format("YYYY-MM-DD");
 
   return oneYearDate;
 }

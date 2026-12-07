@@ -14,9 +14,15 @@ const DetailsHeader = () => {
           value={detailsPage}
           onChange={(e) => setDetailsPage(e.target.value)}
         >
-          <option className="bg-neutral-700" value="history">HISTORY</option>
-          <option className="bg-neutral-700" value="compare">COMPARE</option>
-          <option className="bg-neutral-700" value="favourites">FAVOURITES</option>
+          <option className="bg-neutral-700" value="history">
+            HISTORY
+          </option>
+          <option className="bg-neutral-700" value="compare">
+            COMPARE
+          </option>
+          <option className="bg-neutral-700" value="favourites">
+            FAVOURITES
+          </option>
         </select>
       </div>
 
@@ -24,7 +30,7 @@ const DetailsHeader = () => {
         <div
           className={`border-b ${
             detailsPage == "history" ? "border-comp" : "border-neutral-500"
-          } text-[1rem] py-2.5 px-4 transition-all ease-in-out duration-100 cursor-pointer`}
+          } select-none text-[1rem] py-2.5 px-4 transition-all ease-in-out duration-100 cursor-pointer`}
           value="history"
           onClick={(e) => setDetailsPage("history")}
         >
@@ -33,7 +39,7 @@ const DetailsHeader = () => {
         <div
           className={`border-b ${
             detailsPage == "compare" ? "border-comp" : "border-neutral-500"
-          } text-[1rem] py-2.5 transition-all ease-in-out duration-100 px-4 cursor-pointer`}
+          } select-none text-[1rem] py-2.5 transition-all ease-in-out duration-100 px-4 cursor-pointer`}
           value="compare"
           onClick={(e) => setDetailsPage("compare")}
         >
@@ -42,7 +48,7 @@ const DetailsHeader = () => {
         <div
           className={`border-b ${
             detailsPage == "favourites" ? "border-comp" : "border-neutral-500"
-          } text-[1rem] py-2.5 transition-all ease-in-out duration-100 px-4 cursor-pointer `}
+          } select-none text-[1rem] py-2.5 transition-all ease-in-out duration-100 px-4 cursor-pointer `}
           onClick={(e) => {
             setDetailsPage("favourites");
           }}

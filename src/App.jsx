@@ -70,7 +70,7 @@ function App() {
   }
 
   return (
-    <div className="bg-neutral-900 flex flex-col w-full min-h-260 md:min-h-screen lg:min-h-260 2xl:min-h-screen cursor-default">
+    <div className="bg-neutral-900 flex flex-col w-full min-h-screen cursor-default">
       <Navbar />
       <Main />
     </div>

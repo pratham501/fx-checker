@@ -79,7 +79,10 @@ const CheckRate = () => {
             color={favState == true ? "#0a0a0a" : "#9d9d9d"}
             fill={favState == true ? "#0a0a0a" : "#ffffff00"}
           />
-          <p> {favState == true ? "Favourited" : "Favourite"}</p>
+          <p className="select-none ">
+            {" "}
+            {favState == true ? "Favourited" : "Favourite"}
+          </p>
         </div>
       </div>
     </div>

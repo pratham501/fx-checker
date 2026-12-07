@@ -1,4 +1,5 @@
 import { useFavouriteStore } from "@/stores/FavouriteStore";
+import { useValueStore } from "@/stores/ValueStore";
 import { checkFavState, toggleFavouritePair } from "@/utils/Favourites";
 import { StarIcon } from "lucide-react";
 import React from "react";
@@ -7,6 +8,7 @@ import { useState } from "react";
 
 const FavouritesButton = ({ pair }) => {
   const [favState, setFavState] = useState(false);
+  const { sendCurrency } = useValueStore();
   const { favData } = useFavouriteStore();
 
   function handleFavClick() {
@@ -16,7 +18,7 @@ const FavouritesButton = ({ pair }) => {
   useEffect(() => {
     const favState = checkFavState(pair);
     setFavState(favState);
-  }, [favData]);
+  }, [favData, sendCurrency]);
 
   return (
     <div
